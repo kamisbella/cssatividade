@@ -1,0 +1,34 @@
+
+
+h1{
+    color: black;
+    background-color: beige;
+    display: inline;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-image: url('imagens/nastol.com.ua-9766.jpg');
+    background-size: 1600px 900px;
+    background-attachment: fixed;
+
+}
+
+h2{
+    color: rgb(54, 4, 4);
+    background-color: beige;
+    display: inline;
+    font-family: cursive;
+}
+
+table td,th{
+    padding: 5px};
+    table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 6px solid beige;
+    border-radius: 10px;
+    overflow: hidden;
+}
